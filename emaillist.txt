@@ -1,0 +1,11 @@
+# Sample Email List for SIBOU3AZA Enhanced
+# One email address per line
+# Lines starting with # are comments and will be ignored
+
+# Example emails (replace with your actual subscriber list):
+test@example.com
+user@gmail.com
+subscriber@yahoo.com
+customer@outlook.com
+
+# Add your email addresses below (one per line):
